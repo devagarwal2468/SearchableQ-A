@@ -1,0 +1,5 @@
+agno==2.2.11
+streamlit
+chromadb
+pypdf
+google-genai
